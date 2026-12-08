@@ -1,0 +1,20 @@
+{
+  "name": "capebase",
+  "package": "capebase",
+  "version": "1.0.0",
+  "title": "مكتبة capebase — مكتبة capebase للغة APL للغة APL",
+  "description": "مكتبة capebase للغة APL. كلمات عربية للغة APL تلف حزمة capebase.",
+  "entry": "capebase_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "capebase"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "capebase"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-capebase"
+}
